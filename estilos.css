@@ -62,7 +62,9 @@ section{padding-block:72px}
 .cabeza p{color:var(--muted);font-size:18px}
 .rubros{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .rubro{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
-.rubro p{color:var(--muted)}
+.rubro p{color:var(--muted);flex:1}
+.rubro .btn{align-self:flex-start;margin-top:8px}
+.rubro .pronto{align-self:flex-start;margin-top:8px;font-size:14px;font-weight:700;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:6px 14px}
 .rubro .ej{font-size:14px;color:var(--chicle-texto);font-weight:700}
 
 .funcion{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:center;padding-block:36px;border-top:1px solid var(--line)}
